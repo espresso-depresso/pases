@@ -141,11 +141,11 @@ class Application:
     def __init__(self, root):
         self.root = root
         root.title("TOP SECRET")
-        root.geometry("520x430")
+        root.geometry("540x430")
         root.resizable(False, False)
         root.update_idletasks()
         root.geometry(
-            f"+{(root.winfo_screenwidth() - 520) // 2}"
+            f"+{(root.winfo_screenwidth() - 540) // 2}"
             f"+{(root.winfo_screenheight() - 430) // 2}"
         )
         apply_theme(root)
