@@ -42,7 +42,7 @@ def obtener_carrera(persona):
             valor = carrera.get(clave)
             if isinstance(valor, str) and valor.strip():
                 return valor.strip()
-    return "DISEÑO GRAFICO"
+    return "DISEÑO GRÁFICO"
 
 def obtener_datos_con_token(cedula_busqueda, auth_token):
     """Realiza una petición GET a la API protegida usando el token JWT."""

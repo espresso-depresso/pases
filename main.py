@@ -142,6 +142,7 @@ class Application:
         self.root = root
         root.title("TOP SECRET")
         root.geometry("520x430")
+        root.resizable(False, False)
         root.update_idletasks()
         root.geometry(
             f"+{(root.winfo_screenwidth() - 520) // 2}"
@@ -150,21 +151,21 @@ class Application:
         apply_theme(root)
         self.matrix_background = MatrixBackground(root)
 
-        self.w_titulo = tk.Label(root, text="APLICACION SECRETA DE PASES", fg="#ffffff", font=("Helvetica", 20, "bold underline"))
+        self.w_titulo = tk.Label(root, text="APLICACION SECRETA DE PASES", fg="#ffffff", font=("Comic Sans MS", 20, "bold underline"))
         self.w_titulo.place(x=20, y=20, width=480, height=30)
 
-        self.label3 = tk.Label(root, text="INGRESA CEDULA", fg="#90ee90", bg="#000000", font=("Helvetica", 10, "bold"))
+        self.label3 = tk.Label(root, text="INGRESA CEDULA", fg="#90ee90", bg="#000000", font=("papyrus", 10, "bold"))
         self.label3.place(x=40, y=90, width=440, height=30)
         ToolTip(self.label3, "ingresa cedula")
 
-        self.entry_cedula = tk.Entry(root, font=("Helvetica", 11), justify="center")
+        self.entry_cedula = tk.Entry(root, font=("papyrus", 11), justify="center")
         self.entry_cedula.place(x=40, y=125, width=440, height=30)
 
-        self.label4 = tk.Label(root, text="INGRESA CLAVE", fg="#90ee90", bg="#000000", font=("Helvetica", 10, "bold"))
+        self.label4 = tk.Label(root, text="INGRESA CLAVE", fg="#90ee90", bg="#000000", font=("papyrus", 10, "bold"))
         self.label4.place(x=40, y=170, width=440, height=30)
         ToolTip(self.label4, "ingresa clave")
 
-        self.entry_clave = tk.Entry(root, font=("Helvetica", 11), justify="center", show="*")
+        self.entry_clave = tk.Entry(root, font=("papyrus", 11), justify="center", show="*")
         self.entry_clave.place(x=40, y=205, width=440, height=30)
 
         self.status = tk.Label(
@@ -172,13 +173,13 @@ class Application:
             text="",
             fg="#ffffff",
             bg="#000000",
-            font=("Helvetica", 10),
+            font=("comic sans ms", 10),
             justify="center",
             wraplength=440,
         )
         self.status.place(x=40, y=245, width=440, height=60)
 
-        self.button2 = tk.Button(root, text="DESCARGAR PASE", command=self.on_button2, bg="#ff0000", font=("Helvetica", 20, "bold"))
+        self.button2 = tk.Button(root, text="DESCARGAR PASE", command=self.on_button2, bg="#ff0000", font=("comic sans ms", 20, "bold"))
         self.button2.place(x=150, y=315, width=250, height=60)
         self.entry_cedula.bind("<Return>", lambda _event: self.on_button2())
         self.entry_clave.bind("<Return>", lambda _event: self.on_button2())
